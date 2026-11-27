@@ -1,0 +1,7 @@
+Project: Number Guessing Game
+
+I created a number guessing game using Python. The program selects a random number between 1 and 100, and the player has to guess the number within seven attempts.
+
+After each valid guess, the program tells the player whether the guess is too high or too low. The player starts with 100 points, and 10 points are deducted for every wrong guess. The program also keeps the best score during the current run and provides options to play again, view the best score or quit.
+
+Technologies and concepts used: Python, random module, functions, loops, conditional statements and input validation.
